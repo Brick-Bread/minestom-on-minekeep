@@ -1,0 +1,7 @@
+name: JarSwap
+version: "1.0.1"
+description: Runs custom.jar in the place of Paper.
+main: jarswap.JarSwap
+loader: jarswap.Loader
+api-version: "26.1"
+folia-supported: true
